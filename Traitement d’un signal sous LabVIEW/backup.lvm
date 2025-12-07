@@ -1,0 +1,133 @@
+LabVIEW Measurement	
+Writer_Version	2
+Reader_Version	2
+Separator	Tab
+Decimal_Separator	,
+Multi_Headings	Yes
+X_Columns	No
+Time_Pref	Absolute
+Operator	MY PC
+Date	1904/01/01
+Time	00:00:00,
+***End_of_Header***	
+	
+Channels	1	
+Samples	5	
+Date	2024/12/23	
+Time	12:13:00,7279975891113283915	
+X_Dimension	Time	
+X0	2,3190000000000004E+0	
+Delta_X	0,020000	
+***End_of_Header***		
+X_Value	Sine (Mean)	Comment
+	-4,498796
+	-2,086298
+	3,563005
+	3,684453
+	-1,910375
+
+Channels	1	
+Samples	5	
+Date	2024/12/23	
+Time	12:13:00,8279975891113284803	
+X_Dimension	Time	
+X0	2,4190000000000005E+0	
+Delta_X	0,020000	
+***End_of_Header***		
+X_Value	Sine (Mean)	Comment
+	-4,541336
+	-0,126603
+	4,484549
+	2,138109
+	-3,525519
+
+Channels	1	
+Samples	5	
+Date	2024/12/23	
+Time	12:13:00,927997589111328125	
+X_Dimension	Time	
+X0	2,5190000000000001E+0	
+Delta_X	0,020000	
+***End_of_Header***		
+X_Value	Sine (Mean)	Comment
+	-3,719451
+	1,857190
+	4,552478
+	0,184785
+	-4,469594
+
+Channels	1	
+Samples	5	
+Date	2024/12/23	
+Time	12:13:01,0279975891113282138	
+X_Dimension	Time	
+X0	2,6190000000000002E+0	
+Delta_X	0,020000	
+***End_of_Header***		
+X_Value	Sine (Mean)	Comment
+	-2,189584
+	3,487475
+	3,753861
+	-1,803713
+	-4,562901
+
+Channels	1	
+Samples	5	
+Date	2024/12/23	
+Time	12:13:01,1279975891113283026	
+X_Dimension	Time	
+X0	2,7190000000000003E+0	
+Delta_X	0,020000	
+***End_of_Header***		
+X_Value	Sine (Mean)	Comment
+	-0,242938
+	4,453933
+	2,240712
+	-3,448881
+	-3,787678
+
+Channels	1	
+Samples	5	
+Date	2024/12/23	
+Time	12:13:01,2279975891113283915	
+X_Dimension	Time	
+X0	2,8190000000000004E+0	
+Delta_X	0,020000	
+***End_of_Header***		
+X_Value	Sine (Mean)	Comment
+	1,749950
+	4,572603
+	0,301053
+	-4,437569
+	-2,291486
+
+Channels	1	
+Samples	5	
+Date	2024/12/23	
+Time	12:13:01,3279975891113284803	
+X_Dimension	Time	
+X0	2,9190000000000005E+0	
+Delta_X	0,020000	
+***End_of_Header***		
+X_Value	Sine (Mean)	Comment
+	3,409742
+	3,820897
+	-1,695911
+	-4,581584
+	-0,359120
+
+Channels	1	
+Samples	5	
+Date	2024/12/23	
+Time	12:13:01,427997589111328125	
+X_Dimension	Time	
+X0	3,0190000000000001E+0	
+Delta_X	0,020000	
+***End_of_Header***		
+X_Value	Sine (Mean)	Comment
+	4,420504
+	2,341899
+	-3,370065
+	-3,853513
+	1,641604
+
